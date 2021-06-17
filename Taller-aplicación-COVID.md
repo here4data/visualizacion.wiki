@@ -49,7 +49,7 @@ Los siguientes ejemplos se hacen con base en que la consulta se llama 'WHO-COVID
 * PD Deaths = CALCULATE(sum('WHO-COVID'[Deaths]),PREVIOUSDAY('WHO-COVID'[date_reporte]))  
 
 ### Visualización
-
+![](https://raw.githubusercontent.com/here4data/visualizacion/main/covid%20dash.png)
 1.  Creamos do objetos visuales tipo tarjeta con la información de 
 cumulative_confirmed   
 2.  Creamos do objetos visuales tipo tarjeta con la información de 
