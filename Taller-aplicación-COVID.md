@@ -34,6 +34,7 @@ death_rate: if [Confirmed]=0 then 0 else [Deaths]/[Confirmed]
 <br />
 % Rate by Million: if [confirmed_millon]=0 then 0 else [death_millon]/[confirmed_millon] 
 <br />
+
 ### Relaciones de la información  
 Revisar que exista relación entre la tabla COVID y Country-continente por el campo country  
 ### Cálculos requeridos en DAX 
