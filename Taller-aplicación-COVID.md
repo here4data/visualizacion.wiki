@@ -26,6 +26,7 @@ Nuestra "nueva normalidad" ha hecho que tengamos que adaptarnos de una forma efi
 * Se realice una combinación (merge) con la tabla población por país a través del campo común Country. Esta será de tipo inner. 
 * Se expande el campo pop_per_millon 
 * Ahora crearemos nuevas columnas para los siguientes indicadores 
+<br />
 confirmed_millon: [Cumulative_cases]/[pop_per_millon]
 <br />
 
