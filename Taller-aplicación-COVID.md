@@ -41,15 +41,17 @@ death_rate: if [New_cases]=0 then 0 else [New_deaths]/[New_cases]
 Revisar que exista relación entre la tabla COVID y Country-continente por el campo country  
 ### Cálculos requeridos en DAX 
 Los siguientes ejemplos se hacen con base en que la consulta se llama 'WHO-COVID':
-* %Mortality Rate = DIVIDE( [.Deaths],[.Confirmed]) 
-* Confirmed = sum('WHO-COVID'[New_cases]) 
-* Deaths = sum('WHO-COVID'[New_Deaths]) 
+
+* .Confirmed = sum('WHO-COVID'[New_cases]) 
+* .Deaths = sum('WHO-COVID'[New_Deaths]) 
+* .%Mortality Rate = DIVIDE( [.Deaths],[.Confirmed]) 
+
+* PD Confirmed = CALCULATE(sum('WHO-COVID'[New_cases]),PREVIOUSDAY('WHOCOVID'[Date_reported])) 
+* PD Deaths = CALCULATE(sum('WHO-COVID'[New_Deaths]),PREVIOUSDAY('WHO-COVID'[date_reporte]))  
 * % Groth Conf. = DIVIDE([.Confirmed]-[PD Confirmed],[PD Confirmed])  
 * % Growth Death. = DIVIDE([.Deaths]-[PD Deaths],[PD Deaths]) 
 * PD %Mortality Rate = DIVIDE([PD Deaths],[PD Confirmed]) 
 * Dif. %Mortality Rate = [.%Mortality Rate] - [PD %Mortality Rate] 
-* PD Confirmed = CALCULATE(sum('WHO-COVID'[Confirmed]),PREVIOUSDAY('WHOCOVID'[day])) 
-* PD Deaths = CALCULATE(sum('WHO-COVID'[Deaths]),PREVIOUSDAY('WHO-COVID'[date_reporte]))  
 
 ### Visualización
 ![](https://raw.githubusercontent.com/here4data/visualizacion/main/covid%20dash.png)
