@@ -26,11 +26,11 @@ Nuestra "nueva normalidad" ha hecho que tengamos que adaptarnos de una forma efi
 * Se realice una combinación (merge) con la tabla población por país a través del campo común Country. Esta será de tipo inner. 
 * Se expande el campo pop_per_millon 
 * Ahora crearemos nuevas columnas para los siguientes indicadores 
-confirmed_millon: [Cumulative Confirmed]/[pop_per_millon]
+confirmed_millon: [Cumulative_cases]/[pop_per_millon]
 <br />
-death_millon: [Cumulative Deaths]/[pop_per_millon]
+death_millon: [Cumulative_deaths]/[pop_per_millon]
 <br />
-death_rate: if [Confirmed]=0 then 0 else [Deaths]/[Confirmed]
+death_rate: if [Confirmed]=0 then 0 else [New_deaths]/[New_cases]
 <br />
 % Rate by Million: if [confirmed_millon]=0 then 0 else [death_millon]/[confirmed_millon] 
 <br />
