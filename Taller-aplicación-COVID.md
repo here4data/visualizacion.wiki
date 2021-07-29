@@ -53,7 +53,7 @@ Los siguientes ejemplos se hacen con base en que la consulta se llama 'WHO-COVID
 ![](https://raw.githubusercontent.com/here4data/visualizacion/main/covid%20dash.png)
 1.  Creamos do objetos visuales tipo tarjeta con la información de 
 cumulative_confirmed   
-2.  Creamos do objetos visuales tipo tarjeta con la información de 
+2.  Creamos do objetos visuales tipo tarjeta con la información de cumulative_death
 3.  Creamos objetos visuales tipo tarjeta para confirmed  
 4.  Creamos objetos visuales tipo tarjeta para deaths 
 5.  Creamos un objeto tipo filtro con la información de Continente 
