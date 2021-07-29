@@ -38,7 +38,7 @@ death_rate: if [New_cases]=0 then 0 else [New_deaths]/[New_cases]
 <br />
 
 ### Relaciones de la información  
-Revisar que exista relación entre la tabla COVID y Country-continente por el campo country  
+Revisar que exista relación entre la tabla COVID y Country-continente por el campo country code de dos dígitos. Si tienen algún inconveniente con una relación varios vs varios, es necesario asegurarse que el Country code de dos dígitos de la tabla Country-Continente tenga valores únicos. Esto lo puede hacer seleccionado la columna referente a los dos códigos del país y aplicando eliminar duplicados .
 ### Cálculos requeridos en DAX 
 Los siguientes ejemplos se hacen con base en que la consulta se llama 'WHO-COVID':
 
